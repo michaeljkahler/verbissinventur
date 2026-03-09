@@ -1,0 +1,139 @@
+{
+  "app": {
+    "title": "Verjüngungsinventur",
+    "subtitle": "nach WSL-Methodik (Film 2020)",
+    "lang_switch": "FR"
+  },
+  "nav": {
+    "new_plot": "Neuer Probekreis",
+    "plots": "Alle Probekreise",
+    "export": "Daten exportieren",
+    "help": "Hilfe / Info"
+  },
+  "header": {
+    "title": "Probekreis-Metadaten",
+    "canton": "Kanton",
+    "transect": "Transekt",
+    "plot": "Probe",
+    "date": "Aufnahmedatum",
+    "slope": "Neigung [%]",
+    "shading": "Beschattung [%]",
+    "team": "Personen",
+    "regen_area": "Verj.-günst. Flächenanteil [%]"
+  },
+  "tree": {
+    "title": "Baumaufnahme",
+    "species": "Baumart",
+    "height_class": "Höhenklasse",
+    "distance": "Distanz zum Zentrum [m]",
+    "tree_length": "Baumlänge [cm]",
+    "terminal_shoot": "Endtrieblänge [cm]",
+    "winter_browsing": "Winterverbiss",
+    "summer_browsing": "Sommerverbiss",
+    "other_damage": "Andere Schäden",
+    "remarks": "Bemerkungen",
+    "summary": "Zusammenfassung"
+  },
+  "species_groups": {
+    "nadelbaum": "Immergrüne Nadelbäume",
+    "laubbaum": "Laubbäume und Lärche"
+  },
+  "height_classes": {
+    "H0": "H0: < 9.5 cm (nur Tanne)",
+    "H1": "H1: 10 – 39.5 cm",
+    "H2": "H2: 40 – 69.5 cm",
+    "H3": "H3: 70 – 99.5 cm",
+    "H4": "H4: 100 – 130 cm"
+  },
+  "help": {
+    "slope": "Durchschnittliche Hangneigung im 5m-Umkreis",
+    "shading": "Anteil des Himmels durch Kronendach/Topographie abgedeckt, auf 130 cm, 5%-genau",
+    "shading_explanation": "Schwarzanteil = Beschattung, geschätzt auf 130 cm über Boden",
+    "regen_area": "Flächenanteil wo Verjüngung aufkommen kann (OHNE Wege, Gewässer, Holzpolter, dichtes Gestrüpp)",
+    "distance": "Schrägdistanz vom Probekreiszentrum zum Fusspunkt des Bäumchens",
+    "tree_length": "Länge entlang Stamm, inkl. Endtrieb 2025, OHNE frischen Austrieb 2026, OHNE Knospe",
+    "terminal_shoot": "Endtrieb 2025 (im 2025 gebildet), gestreckt, bis Knospenschuppennarbe",
+    "terminal_shoot_zero": "0 = kein Trieb gebildet",
+    "johannistrieb": "Nur bis letzte Knospenschuppennarbe messen. Johannistriebe werden NICHT dazugezählt. Ersatztrieb gilt als Endtrieb wenn er alten überragt (Laub) / obersten Astquirl überragt (Nadel).",
+    "johannistrieb_title": "Johannistrieb / Ersatztrieb",
+    "endtrieb_info": "Endtrieb-Messung",
+    "other_species": "Welche Art genau?",
+    "delayed": "verzögert",
+    "animal_type": "Tierart (falls nicht Wild)",
+    "max_trees_warning": "Bereits 2 Bäumchen für diese Baumart × Höhenklasse erfasst!",
+    "height_mismatch": "Baumlänge passt nicht zur Höhenklasse"
+  },
+  "validation": {
+    "required": "Pflichtfeld",
+    "range": "Wert ausserhalb des gültigen Bereichs",
+    "height_mismatch": "Baumlänge passt nicht zur gewählten Höhenklasse",
+    "invalid_date": "Ungültiges Datum"
+  },
+  "buttons": {
+    "save": "Speichern",
+    "update": "Aktualisieren",
+    "next": "Weiter",
+    "back": "Zurück",
+    "delete": "Löschen",
+    "add_tree": "Neues Bäumchen erfassen",
+    "export": "Exportieren",
+    "continue_trees": "Weiter zu Baumaufnahme",
+    "edit_header": "Header bearbeiten",
+    "back_to_plots": "Zurück zur Plot-Liste",
+    "correct": "Korrigieren",
+    "more_images": "Mehr Bilder",
+    "download": "Herunterladen",
+    "share": "Teilen",
+    "delete_all": "Alle Daten löschen",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen"
+  },
+  "confirm": {
+    "delete": "Wirklich löschen?",
+    "delete_all_title": "Alle Daten löschen",
+    "delete_all_msg": "Alle {count} Probekreise mit {trees} Bäumchen werden unwiderruflich gelöscht.",
+    "delete_all_confirm": "Zum Bestätigen 'LÖSCHEN' eingeben",
+    "delete_all_keyword": "LÖSCHEN"
+  },
+  "export": {
+    "title": "Daten exportieren",
+    "format": "Format",
+    "csv": "CSV (Excel-kompatibel)",
+    "json": "JSON",
+    "scope": "Umfang",
+    "all_plots": "Alle Probekreise",
+    "single_plot": "Einzelner Probekreis",
+    "no_data": "Keine Daten zum Exportieren vorhanden."
+  },
+  "plot_list": {
+    "title": "Alle Probekreise",
+    "empty": "Noch keine Probekreise erfasst.",
+    "trees_count": "{count} Bäumchen",
+    "transect_label": "T",
+    "plot_label": "P"
+  },
+  "plot_overview": {
+    "title": "Probekreis-Übersicht",
+    "empty": "Noch keine Bäumchen erfasst.",
+    "col_species": "Art",
+    "col_hk": "HK",
+    "col_dist": "Dist",
+    "col_length": "Länge",
+    "col_shoot": "ET",
+    "col_wv": "WV",
+    "col_sv": "SV"
+  },
+  "about": {
+    "title": "Über diese App",
+    "methodology": "Diese App basiert auf der Verjüngungsinventur-Anleitung von A.D. Kupferschmid, WSL (rev. 1.3.2026).",
+    "film": "Instruktionsfilm WSL 2020",
+    "version": "App-Version",
+    "contact": "Kontakt",
+    "offline_ready": "Offline-fähig",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "search": {
+    "placeholder": "Baumart suchen..."
+  }
+}

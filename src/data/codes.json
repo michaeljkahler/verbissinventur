@@ -1,0 +1,96 @@
+{
+  "winterverbiss": [
+    {
+      "code": "n",
+      "de_short": "Nicht verbissen",
+      "de_long": "Nicht verbissen, kein Schaden, normal gebildeter Endtrieb",
+      "fr_short": "Non abrouti",
+      "fr_long": "Non abrouti, pas de dégât, rameau terminal normal",
+      "image_ref": null,
+      "color": "#4caf50"
+    },
+    {
+      "code": "l",
+      "de_short": "Leichter Verbiss",
+      "de_long": "Leichter Verbiss; nur Terminalknospe, >50% des Triebes noch vorhanden",
+      "fr_short": "Léger",
+      "fr_long": "Léger; seul bourgeon terminal abrouti, >50% de la pousse encore là",
+      "image_ref": "winterverbiss/code_l_gaemse.jpeg",
+      "color": "#ffeb3b"
+    },
+    {
+      "code": "s",
+      "de_short": "Mittel bis stark",
+      "de_long": "Mittel bis starker Verbiss; grosse Teile abgefressen",
+      "fr_short": "Moyen à fort",
+      "fr_long": "Moyen à fort; grande partie abroutie",
+      "image_ref": "winterverbiss/code_s_tanne.jpeg",
+      "color": "#f44336"
+    },
+    {
+      "code": "a",
+      "de_short": "Andere Schäden",
+      "de_long": "Andere Schäden (Fegen, Holzschlag, Frost, Insekten)",
+      "fr_short": "Autres dégâts",
+      "fr_long": "Autres dégâts (frottis, coupe, gel, insectes)",
+      "image_ref": "winterverbiss/code_a_1.jpeg",
+      "color": "#ff9800"
+    },
+    {
+      "code": "d",
+      "de_short": "Dürr",
+      "de_long": "Dürrer Trieb oder dürres Ende (Gipfeldürre, Eschentriebsterben)",
+      "fr_short": "Sec",
+      "fr_long": "Rameau sec ou terminaison desséchée (descente de cime, chalarose)",
+      "image_ref": "winterverbiss/code_d.jpeg",
+      "color": "#9e9e9e"
+    },
+    {
+      "code": "o",
+      "de_short": "Kein Endtrieb",
+      "de_long": "Endtrieb nicht vorhanden",
+      "fr_short": "Pas de rameau terminal",
+      "fr_long": "Absence de rameau terminal",
+      "image_ref": "winterverbiss/code_o.jpeg",
+      "color": "#212121"
+    },
+    {
+      "code": "u",
+      "de_short": "Unklar",
+      "de_long": "Unklar was Endtrieb ist",
+      "fr_short": "Pas clair",
+      "fr_long": "Rameau terminal difficilement discernable",
+      "image_ref": null,
+      "color": "#ffffff"
+    }
+  ],
+  "sommerverbiss": [
+    {
+      "code": "0",
+      "de_short": "Kein Verbiss",
+      "de_long": "Kein Verbiss, kein Schaden",
+      "fr_short": "Non abrouti",
+      "fr_long": "Non abrouti, pas de dégât",
+      "image_ref": null,
+      "color": "#4caf50"
+    },
+    {
+      "code": "1",
+      "de_short": "Sommerverbiss",
+      "de_long": "Verbiss während Vegetationssaison (vor Verholzung)",
+      "fr_short": "Abroutissement estival",
+      "fr_long": "Abroutissement pendant période de végétation (avant lignification)",
+      "image_ref": "sommerverbiss/code_1_foto1.jpeg",
+      "color": "#f44336"
+    },
+    {
+      "code": "u",
+      "de_short": "Unklar",
+      "de_long": "Unklar, resp. kein Endtrieb vorhanden",
+      "fr_short": "Pas clair",
+      "fr_long": "Pas clair ou pas de rameau terminal",
+      "image_ref": null,
+      "color": "#ffffff"
+    }
+  ]
+}

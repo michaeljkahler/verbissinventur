@@ -1,0 +1,139 @@
+{
+  "app": {
+    "title": "Inventaire du rajeunissement",
+    "subtitle": "selon méthodologie WSL (Film 2020)",
+    "lang_switch": "DE"
+  },
+  "nav": {
+    "new_plot": "Nouvelle placette",
+    "plots": "Toutes les placettes",
+    "export": "Exporter les données",
+    "help": "Aide / Info"
+  },
+  "header": {
+    "title": "Métadonnées de la placette",
+    "canton": "Canton",
+    "transect": "Transect",
+    "plot": "Placette",
+    "date": "Date du relevé",
+    "slope": "Pente [%]",
+    "shading": "Degré de recouvrement [%]",
+    "team": "Équipe",
+    "regen_area": "Zone favorable à la régénération [%]"
+  },
+  "tree": {
+    "title": "Relevé d'arbre",
+    "species": "Essence",
+    "height_class": "Classe de hauteur",
+    "distance": "Distance au centre [m]",
+    "tree_length": "Longueur de l'arbre [cm]",
+    "terminal_shoot": "Longueur rameau terminal [cm]",
+    "winter_browsing": "Abroutissement hivernal",
+    "summer_browsing": "Abroutissement estival",
+    "other_damage": "Autres dégâts",
+    "remarks": "Remarques",
+    "summary": "Résumé"
+  },
+  "species_groups": {
+    "nadelbaum": "Résineux sempervirents",
+    "laubbaum": "Feuillus et mélèze"
+  },
+  "height_classes": {
+    "H0": "H0: < 9.5 cm (sapin uniquement)",
+    "H1": "H1: 10 – 39.5 cm",
+    "H2": "H2: 40 – 69.5 cm",
+    "H3": "H3: 70 – 99.5 cm",
+    "H4": "H4: 100 – 130 cm"
+  },
+  "help": {
+    "slope": "Pente moyenne dans un rayon de 5 m",
+    "shading": "Part du ciel cachée par la canopée/topographie, à 130 cm, précision 5%",
+    "shading_explanation": "Part noire = degré de recouvrement, estimé à 130 cm au-dessus du sol",
+    "regen_area": "Part de surface favorable au rajeunissement (SANS chemins, cours d'eau, piles de bois, broussailles denses)",
+    "distance": "Distance oblique du centre de la placette au pied de l'arbre",
+    "tree_length": "Longueur le long de la tige, y compris rameau terminal 2025, SANS pousse 2026, SANS bourgeon",
+    "terminal_shoot": "Rameau terminal 2025, de la base du bourgeon à la cicatrice des écailles",
+    "terminal_shoot_zero": "0 = aucun rameau formé",
+    "johannistrieb": "Mesurer uniquement jusqu'à la dernière cicatrice de bourgeon. Les pousses proleptiques ne sont PAS comptées. Le rameau de remplacement est un nouveau rameau terminal s'il dépasse l'ancien (feuillus) / le plus haut verticille (résineux).",
+    "johannistrieb_title": "Pousse proleptique / Rameau de remplacement",
+    "endtrieb_info": "Mesure du rameau terminal",
+    "other_species": "Quelle essence exactement?",
+    "delayed": "retardé",
+    "animal_type": "Espèce animale (si autre que gibier)",
+    "max_trees_warning": "Déjà 2 arbres relevés pour cette essence × classe de hauteur!",
+    "height_mismatch": "La longueur ne correspond pas à la classe de hauteur"
+  },
+  "validation": {
+    "required": "Champ obligatoire",
+    "range": "Valeur hors de la plage autorisée",
+    "height_mismatch": "La longueur de l'arbre ne correspond pas à la classe de hauteur choisie",
+    "invalid_date": "Date invalide"
+  },
+  "buttons": {
+    "save": "Enregistrer",
+    "update": "Mettre à jour",
+    "next": "Suivant",
+    "back": "Retour",
+    "delete": "Supprimer",
+    "add_tree": "Relever un nouvel arbre",
+    "export": "Exporter",
+    "continue_trees": "Continuer avec le relevé",
+    "edit_header": "Modifier l'en-tête",
+    "back_to_plots": "Retour à la liste",
+    "correct": "Corriger",
+    "more_images": "Plus d'images",
+    "download": "Télécharger",
+    "share": "Partager",
+    "delete_all": "Supprimer toutes les données",
+    "cancel": "Annuler",
+    "confirm": "Confirmer"
+  },
+  "confirm": {
+    "delete": "Vraiment supprimer?",
+    "delete_all_title": "Supprimer toutes les données",
+    "delete_all_msg": "Les {count} placettes avec {trees} arbres seront supprimées irréversiblement.",
+    "delete_all_confirm": "Taper 'SUPPRIMER' pour confirmer",
+    "delete_all_keyword": "SUPPRIMER"
+  },
+  "export": {
+    "title": "Exporter les données",
+    "format": "Format",
+    "csv": "CSV (compatible Excel)",
+    "json": "JSON",
+    "scope": "Portée",
+    "all_plots": "Toutes les placettes",
+    "single_plot": "Placette individuelle",
+    "no_data": "Aucune donnée à exporter."
+  },
+  "plot_list": {
+    "title": "Toutes les placettes",
+    "empty": "Aucune placette relevée.",
+    "trees_count": "{count} arbres",
+    "transect_label": "T",
+    "plot_label": "P"
+  },
+  "plot_overview": {
+    "title": "Aperçu de la placette",
+    "empty": "Aucun arbre relevé.",
+    "col_species": "Ess.",
+    "col_hk": "CH",
+    "col_dist": "Dist",
+    "col_length": "Long.",
+    "col_shoot": "RT",
+    "col_wv": "AH",
+    "col_sv": "AE"
+  },
+  "about": {
+    "title": "À propos",
+    "methodology": "Cette application est basée sur les instructions d'inventaire du rajeunissement de A.D. Kupferschmid, WSL (rév. 1.3.2026).",
+    "film": "Film d'instruction WSL 2020",
+    "version": "Version de l'app",
+    "contact": "Contact",
+    "offline_ready": "Disponible hors ligne",
+    "online": "En ligne",
+    "offline": "Hors ligne"
+  },
+  "search": {
+    "placeholder": "Chercher une essence..."
+  }
+}
