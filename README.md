@@ -1,5 +1,12 @@
 # Verbissinventur — Mobile PWA
 
+[![App starten](https://img.shields.io/badge/%F0%9F%8C%B2%20App%20starten-Verbissinventur-brightgreen?style=for-the-badge&logoColor=white)](https://michaeljkahler.github.io/verbissinventur/)
+
+> **[https://michaeljkahler.github.io/verbissinventur/](https://michaeljkahler.github.io/verbissinventur/)**
+> Einfach Link auf dem Smartphone öffnen und als App installieren.
+
+---
+
 Mobile Progressive Web App (PWA) für die Verjüngungsinventur nach WSL-Methodik (Kupferschmid, rev. 1.3.2026, passend zu Film 2020).
 
 **Zweisprachig:** Deutsch (DE) und Français (FR)
